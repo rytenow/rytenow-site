@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryter — Portfolio</title>
+  <meta name="description" content="Computer Science student and software developer. Building clean, purposeful software." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">RN</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#repos">Repos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="container">
+        <p class="hero-kicker">Hi, I'm</p>
+        <h1 class="hero-name">Ryter</h1>
+        <p class="hero-tagline">Computer Science Student &amp; Software Developer</p>
+        <div class="hero-cta">
+          <a href="mailto:your@email.com" class="btn btn-primary">Get in touch</a>
+          <a href="https://github.com/rytenow" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/yourprofile" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-arrow" aria-label="Scroll to About">↓</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container section-inner">
+        <h2 class="section-heading">About</h2>
+        <div class="about-text">
+          <p>I'm a Computer Science student at the Singapore Institute of Technology with a passion for building software that is clean, performant, and genuinely useful. I enjoy working across the full stack — from designing data models and APIs to crafting responsive, accessible interfaces.</p>
+          <p>I'm currently looking for internship and graduate opportunities where I can contribute to meaningful products, grow alongside talented engineers, and keep shipping things I'm proud of.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container section-inner">
+        <h2 class="section-heading">Skills</h2>
+        <div class="skills-groups">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="chips">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Java</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web &amp; Frameworks</h3>
+            <ul class="chips">
+              <li>HTML / CSS</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; Platforms</h3>
+            <ul class="chips">
+              <li>Git &amp; GitHub</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+              <li>Linux</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container section-inner">
+        <h2 class="section-heading">Projects</h2>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-body">
+              <h3>Project Title One</h3>
+              <p>A concise description of the project — what it does, the problem it solves, or the tech that makes it interesting. One or two sentences.</p>
+            </div>
+            <a href="#" class="card-link" target="_blank" rel="noopener noreferrer">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Project Title Two</h3>
+              <p>Highlight an outcome or impact — e.g. "Reduced processing time by 40%" or "Used by 200+ students." Keep it concrete and scannable.</p>
+            </div>
+            <a href="#" class="card-link" target="_blank" rel="noopener noreferrer">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Project Title Three</h3>
+              <p>Another compelling project. Focus on what makes it worth a recruiter's 10 seconds — unique approach, scale, or a neat technical decision.</p>
+            </div>
+            <a href="#" class="card-link" target="_blank" rel="noopener noreferrer">View project →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPOS -->
+    <section id="repos">
+      <div class="container section-inner">
+        <h2 class="section-heading">GitHub</h2>
+        <div id="repos-grid" class="card-grid" aria-live="polite">
+          <p class="repos-status">Loading repositories…</p>
+        </div>
+        <a class="repos-more" href="https://github.com/rytenow?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories →</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container section-inner contact-inner">
+        <h2 class="section-heading">Contact</h2>
+        <p class="contact-lead">Open to internships, collaborations, and interesting conversations.</p>
+        <ul class="contact-list">
+          <li>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="mailto:your@email.com">your@email.com</a>
+          </li>
+          <li>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.866-.014-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.157-1.11-1.465-1.11-1.465-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            <a href="https://github.com/rytenow" target="_blank" rel="noopener noreferrer">github.com/rytenow</a>
+          </li>
+          <li>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">linkedin.com/in/yourprofile</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Ryter · Built with plain HTML, CSS &amp; JS · Deployed via GitHub Actions</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
